@@ -101,8 +101,6 @@ Author
 
 Muhsina Shahul
 
-POstgraduate in Bioinformatics
+Postgraduate in Bioinformatics
 
-License
 
-This project is intended for academic and research purposes.
